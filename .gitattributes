@@ -42,3 +42,4 @@ Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-Q3_K_M.gguf filter=lfs diff=lfs m
 Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-IQ4_XS.gguf filter=lfs diff=lfs merge=lfs -text
 Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-Q5_K_M.gguf filter=lfs diff=lfs merge=lfs -text
 Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf filter=lfs diff=lfs merge=lfs -text
+Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-BF16.gguf filter=lfs diff=lfs merge=lfs -text
