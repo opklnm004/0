@@ -37,3 +37,4 @@ mmproj-Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf filter=lfs diff=l
 Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-IQ2_M.gguf filter=lfs diff=lfs merge=lfs -text
 Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-IQ3_M.gguf filter=lfs diff=lfs merge=lfs -text
 Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf filter=lfs diff=lfs merge=lfs -text
+Qwen3.5-35B-A3B-Uncensored-HauhauCS-Aggressive-Q8_0.gguf filter=lfs diff=lfs merge=lfs -text
